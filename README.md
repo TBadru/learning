@@ -70,9 +70,9 @@ A running log of things I'm learning to build strong fundamentals while also exp
 ||[Intro to SQL for Data Science](https://www.datacamp.com/courses/intro-to-sql-for-data-science)|2h|✅|
 ||[Intermediate SQL](https://www.datacamp.com/courses/intermediate-sql)|4h|✅|
 ||[Joining Data in SQL](https://www.datacamp.com/courses/joining-data-in-sql)|4h|✅|
-||[Data Manipulation in SQL](https://app.datacamp.com/learn/courses/data-manipulation-in-sql)|4h|⬜|
-||[Exploratory Data Analysis in SQL](https://www.datacamp.com/courses/sql-for-exploratory-data-analysis)|4h|⬜|
-||[Analyzing Business Data in SQL](https://www.datacamp.com/courses/analyzing-business-data-in-sql)|4h|⬜|
+||[Data Manipulation in SQL](https://app.datacamp.com/learn/courses/data-manipulation-in-sql)|4h|✅|
+||[Exploratory Data Analysis in SQL](https://www.datacamp.com/courses/sql-for-exploratory-data-analysis)|4h|✅|
+||[Analyzing Business Data in SQL](https://www.datacamp.com/courses/analyzing-business-data-in-sql)|4h|✅|
 ||[Reporting in SQL](https://www.datacamp.com/courses/reporting-in-sql)|4h|⬜|
 ||[NoSQL Concepts](https://www.datacamp.com/courses/nosql-concepts)|2h|✅|
 ||[Introduction to MongoDB in Python](https://www.datacamp.com/courses/introduction-to-using-mongodb-for-data-science-with-python)|3h|⬜|
@@ -216,6 +216,7 @@ A running log of things I'm learning to build strong fundamentals while also exp
 |Book|[Hands-On Large Language Models: Language Understanding and Generation](https://www.amazon.com/Hands-Large-Language-Models-Understanding/dp/1098150961)|424 pgs|✅|
 ||[Large Language Models: A Deep Dive: Bridging Theory and Practice](https://www.amazon.com/Large-Language-Models-Bridging-Practice/dp/3031656466)|600 pgs|⬜|
 ||[Build a Large Language Model (From Scratch)](https://www.manning.com/books/build-a-large-language-model-from-scratch)|472 pgs|✅|
+||[An Illustrated Guide to AI Agents](https://www.oreilly.com/library/view/an-illustrated-guide/9798341662681/)|450 pgs|✅|
 ||[The Hundred-Page Language Models Book](https://thelmbook.com/)|100 pgs|✅|
 ||[Super Study Guide: Transformers & Large Language Models](https://www.amazon.com/Super-Study-Guide-Transformers-Language/dp/B0DC4NYLTN)|350 pgs|✅|
 ||[The Smol Training Playbook: The Secrets to Building World-Class LLMs](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook#training-compass-why--what--how)||⬜|
@@ -263,6 +264,7 @@ A running log of things I'm learning to build strong fundamentals while also exp
 ||[The Potential of RLMs](https://www.dbreunig.com/2026/02/09/the-potential-of-rlms.html)||✅|
 ||[The Curious Case of the bos_token](https://www.lesswrong.com/posts/tr3DrQiuyxkDpPqx2/the-curious-case-of-the-bos_token)||✅|
 ||[Transformer Math 101](https://blog.eleuther.ai/transformer-math/)||✅|
+||[Looped Transformers: Thinking twice with the same weights](https://huggingface.co/spaces/dlouapre/looped-transformers)|||
 
 #### Post-training (RLHF / RLVR)
 
@@ -281,6 +283,7 @@ A running log of things I'm learning to build strong fundamentals while also exp
 ||[Full Workshop: Reinforcement Learning, Kernels, Reasoning, Quantization & Agents — Daniel Han](https://youtu.be/OkEGJ5G3foU)|2h42m|✅|
 ||[Special Topics in Kernels, RL, Reward Hacking in Agents — Daniel Han, Unsloth](https://youtu.be/uIiA6DquRiE)|2h20m|✅|
 ||[Everything Is a Rollout — Alex Shaw + Ryan Marten, Terminal-Bench, Harbor](https://youtu.be/jRCpXUjz4CI)|21m|✅|
+||[Post-Training Gemini 4 for Real Engineering Work](https://youtu.be/fTHByDwTxGM)|18m|✅|
 |Article|[Scaling test-time compute - a Hugging Face Space by HuggingFaceH4](https://huggingface.co/spaces/HuggingFaceH4/blogpost-scaling-test-time-compute)||✅|
 ||[DeepSeek R1's recipe to replicate o1 and the future of reasoning LMs](https://www.interconnects.ai/p/deepseek-r1-recipe-for-o1)||✅|
 ||[The Illustrated DeepSeek-R1](https://newsletter.languagemodels.co/p/the-illustrated-deepseek-r1)||✅|
@@ -583,6 +586,7 @@ A running log of things I'm learning to build strong fundamentals while also exp
 ||[How to Build, Evaluate, and Iterate on LLM Agents](https://youtu.be/0pnEUAwoDP0)|1h2m|✅|
 ||[How Claude Code Works - Jared Zoneraich, PromptLayer](https://www.youtube.com/watch?v=RFKCzGlAU6Q)|1h5m|✅|
 ||[Build Agents That Run for Hours (Without Losing the Plot) — Ash Prabaker & Andrew Wilson, Anthropic](https://www.youtube.com/watch?v=mR-WAvEPRwE)|1h15m|✅|
+||[Stanford CS146S: How always-on agents work](https://www.youtube.com/watch?v=L1OBRtfPS34)|45m|✅|
 |Article|[Tool Invocation - Demonstrating the Marvel of GPT's Flexibility](https://blog.jnbrymn.com/2024/01/30/the-marvel-of-GPT-generality.html)||✅|
 ||[Introducing smolagents, a simple library to build agents](https://huggingface.co/blog/smolagents)||✅|
 ||[What Problem Does The Model Context Protocol Solve?](https://www.aihero.dev/what-problem-does-model-context-protocol-solve)||✅|
@@ -753,8 +757,6 @@ A running log of things I'm learning to build strong fundamentals while also exp
 |Course|[Deeplizard: Neural Network Programming - Deep Learning with PyTorch](https://www.youtube.com/playlist?list=PLZbbT5o_s2xrfNyHZsM6ufI0iZENK9xgG)|20/20|✅|
 |Datacamp|[Introduction to Deep Learning with PyTorch](https://www.datacamp.com/courses/deep-learning-with-pytorch)|4h|✅|
 ||[Intermediate Deep Learning with PyTorch](https://app.datacamp.com/learn/courses/intermediate-deep-learning-with-pytorch)|4h|✅|
-||[Deep Learning for Text with PyTorch](https://www.datacamp.com/courses/deep-learning-for-text-with-pytorch)|4h|⬜|
-||[Deep Learning for Images with PyTorch](https://www.datacamp.com/courses/deep-learning-for-images-with-pytorch)|4h|⬜|
 |Article|[PyTorch internals](https://blog.ezyang.com/2019/05/pytorch-internals/)||⬜|
 ||[Taking PyTorch For Granted](https://nrehiew.github.io/blog/pytorch/)||⬜|
 
